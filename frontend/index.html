@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bedrock AI 채팅</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked@9.1.6/marked.min.js"></script>
+</head>
+<body>
+    <div class="app-layout">
+        <div class="sidebar" id="sidebar" style="display: none;">
+            <div class="session-panel">
+                <h3>세션 목록</h3>
+                <div class="session-list" id="sessionList"></div>
+                <button id="newSessionButton">새 세션 시작</button>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="header">
+                <h1>🤖 Bedrock AI 1:1 채팅</h1>
+                <div class="status" id="status">연결 중...</div>
+            </div>
+            
+            <div class="chat-container">
+                <div class="messages" id="messages"></div>
+            </div>
+            
+            <div class="input-container">
+                <input type="text" id="messageInput" placeholder="메시지를 입력하세요..." disabled>
+                <button id="sendButton" disabled>전송</button>
+            </div>
+            
+            <div class="config">
+                <input type="text" id="usernameInput" placeholder="사용자명" value="User">
+                <input type="text" id="websocketUrl" placeholder="WebSocket URL을 입력하세요">
+                <button id="connectButton">세션 로드</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
